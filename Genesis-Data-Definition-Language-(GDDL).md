@@ -1,6 +1,7 @@
 Genesis uses its own Data Definition Language for defining the structure and type of data to be generated.
 
 An example of the GDDL is as follows;
+
 [N:t],[N:f],[N:s],[A:N S|T|R|P],[D:y/m/d],[D:H:M:S],[T:01??-???-????],[T:07???-??????]
 
 Each element within [] indicates a column of data, so this command will generate 8 columns.
