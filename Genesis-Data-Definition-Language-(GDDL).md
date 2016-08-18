@@ -4,10 +4,11 @@ An example of the GDDL is as follows;
 
 [N:t],[N:f],[N:s],[A:N S|T|R|P],[D:y/m/d],[D:H:M:S],[T:01??-???-????],[T:07???-??????]
 
-Each element within [] indicates a column of data, so this command will generate 8 columns.
-The first letter within [] indicates the type of data to be generated; e.g. N = Name, A = Address, etc.
-The letters after the colon indicate the structure of the data; e.g. for Names, f = Forename, s = Surname, etc.
-Any other character that doesn't correspond to a data definition term will be retained; e.g. spaces, hyphens, etc.
+This command is parsed as follows;
+* Each element within [] indicates a column of data, so this command will generate 8 columns.
+* The first letter within [] indicates the type of data to be generated; e.g. N = Name, A = Address, etc.
+* The letters after the colon indicate the structure of the data; e.g. for Names, f = Forename, s = Surname, etc.
+* Any other character that doesn't correspond to a data definition term will be retained; e.g. spaces, hyphens, etc.
 
 So, the above GDDL will generate data with;
 * A Title column (t)
